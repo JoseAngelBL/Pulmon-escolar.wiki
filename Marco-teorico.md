@@ -16,6 +16,7 @@ Tu proyecto puede aportar un enfoque educativo específico para estudiantes,
 integrando datos en tiempo real con material pedagógico adaptado a su nivel,
 fomentando la conciencia ambiental desde la escuela, algo que no está presente
 en la estrategia nacional general.
+
 2. Sistema de Vigilancia de la Calidad del Aire en Bucaramanga (2021-2023)
 Referencia: Corporación Autónoma Regional para la Defensa de la Meseta de
 Bucaramanga (CDMB)
@@ -29,7 +30,8 @@ Plus diferenciador:
 Mientras que el SVCA está orientado a la comunidad general y autoridades, tu
 sistema puede focalizarse en un público escolar, con alertas personalizadas y
 recomendaciones prácticas para estudiantes, promoviendo una cultura preventiva
-desde edades tempranas
+desde edades tempranas.
+
 3. Evaluación de Planes de Calidad del Aire en el Valle de Aburrá (2023)
 Referencia: Politécnico Colombiano Jaime Isaza Cadavid.
 Resumen:
@@ -39,6 +41,7 @@ CO y NO2, y estableciendo umbrales para prevención, alerta y emergencia. Se
 destaca la necesidad de acciones específicas para mitigar episodios críticos, pero
 se evidencia que aún persisten eventos de contaminación que afectan la salud
 pública.
+
 Plus diferenciador:
 Tu proyecto puede incorporar estos niveles de alerta oficiales y adaptarlos en una
 interfaz amigable para estudiantes, facilitando la comprensión y la respuesta
