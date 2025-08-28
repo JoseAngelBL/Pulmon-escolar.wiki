@@ -2,6 +2,7 @@ Bienvenido a Pulmon-escolar wiki!
 
 
 1.< Problema o necesidad.
+
 La Institución Educativa República de Uruguay, ubicada en la Comuna 5 de Medellín, enfrenta una problemática relacionada con la exposición continua de sus estudiantes a una mala calidad del aire, tanto dentro como fuera de las aulas. Esto afecta negativamente la salud respiratoria, el bienestar y el rendimiento académico de los alumnos.
 
 Elementos clave del problema:
